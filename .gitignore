@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env*.local
+!.env.example
+
+# Stencil build outputs & cache
+www/
+dist/
+loader/
+.stencil/
+
+# Generated Tailwind CSS entry
+src/global/app.css
+
+# Misc
+coverage/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
